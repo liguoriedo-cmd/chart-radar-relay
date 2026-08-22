@@ -1,0 +1,5 @@
+# Una sola dipendenza, e fa entrambe le cose che servono: il client
+# WebSocket verso Twelve Data e il server HTTP che parla ai browser.
+# Tenerne una sola invece di due (per esempio `websockets` + un server
+# separato) vuol dire un solo pezzo da aggiornare quando esce una falla.
+aiohttp>=3.9,<4
